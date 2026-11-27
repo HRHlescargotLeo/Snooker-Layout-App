@@ -28,24 +28,17 @@ A top-down, to-scale snooker table and English 8-ball pool table in a single web
 ## Setting up from photos
 
 1. Open **From photos** (under More on a phone).
-2. Take or choose one to three photos. For the best results, take one from each end of the table with the phone held as high as you can (the lower the phone, the more the balls streak), and keep all four corner pockets in the frame. A third photo from the side helps when balls are bunched together.
-3. For each photo, check the four corner markers. They go on the corner of the cloth, where the cushions meet inside each pocket. The app draws the baulk line and D onto the photo in dashed yellow, and they should land on the table's own markings. If they're at the wrong end, tap **Turn** twice. With two or more photos, the app also checks the ends itself: it turns any photo that doesn't line up with the others, and says so.
-4. Tap **Build layout**.
+2. Take or choose one to three photos, with the phone held as high as you can (the lower the phone, the more the balls streak). The whole table doesn't need to be in the photo: in a club it's often hard to get far enough back, so you can photograph just the end or corner you care about, as long as at least one pocket is in the shot.
+3. On each photo, mark the pockets. Six buttons sit above the photo: **Yellow**, **Green**, **Middle yellow**, **Middle green**, **Black yellow** and **Black green** (in pool: Baulk right/left, Middle right/left, Top right/left). Choose one, then tap that pocket in the photo; the marker snaps to the centre of the hole. Mark every pocket you can see. To move a marker, drag it (a magnifier shows where it is), or choose its button again and tap. **Clear pockets** starts again.
+   - When the whole table is in the photo, the app marks all six pockets itself. Check they're on the right pockets. With two or more photos, the app also checks the ends: it turns any auto-marked photo that doesn't line up with the others, and says so.
+   - The app draws the cushions, baulk line<sup>†</sup>, D<sup>†</sup> and spots<sup>†</sup> onto the photo in dashed lines. They should land on the table's own markings. If they don't, a marker is on the wrong pocket.
+4. Tap **Build layout**. If the photos cover the whole table, every ball is placed. If they cover only part of it, only balls inside that area are updated and the rest of the board stays as it was. You can add photos of other areas and build again.
 
-**How it works.** If the photo records the lens's focal length (most phones do), the app uses it to work out the camera's position accurately. From a low angle it places each ball by the point where it meets the cloth, and it uses the cue ball to correct for warm or cool lighting. The four corners give the mapping from the photo to the table in millimetres, and also where the camera was. A ball's centre sits 26 mm above the cloth, so in a straightened photo it appears to lean away from the camera. The app corrects for that using the camera position. When there are several photos, it merges each ball's sightings and takes a vote on the colour.
+<sup>†</sup> Snooker only.
 
-In tests on rendered photos with known ball positions, two end-on photos placed every ball to within about 1 cm. Real photos will be less tidy than that, so check the balls ringed in orange.
+**How it works.** The marked pockets show where the photo is on the table, and the camera's position is solved from them. The app also uses the lens's focal length (most phones record it in the photo), the size of every ball in the shot (all balls are the same known size), and the baulk line and D when they're in view. With a single corner pocket it also uses the cushion edges running out of it. From a low angle it places each ball by the point where it meets the cloth, and it uses the cue ball to correct for warm or cool lighting. A ball's centre sits 26 mm above the cloth, so in a straightened photo it appears to lean away from the camera. The app corrects for that using the camera position. When there are several photos, it merges each ball's sightings and takes a vote on the colour.
 
-### Photographing part of the table
-
-In a club it's often hard to get far enough back, or high enough, to fit the whole table in one photo. You can photograph just the part you need instead, as long as at least one pocket is in the shot.
-
-1. Take the photo from as high as you can, looking fairly steeply down, with a pocket in view. The app usually recognises a part-of-table photo by itself; if not, choose **Part of the table** at the top of the corner screen.
-2. Tap the pocket you photographed on the small table diagram. For a corner pocket, the app normally places the markers itself: a round marker where the cushion edges meet, and two square markers along those cushions. Drag them into place if needed.
-3. If a second pocket is in view, tap it as well. The baulk line, D and spots are picked up automatically when they're in view, and each one makes the result more accurate.
-4. Tap **Build layout**. Only balls inside the photographed area are updated; the rest of the board stays as it was. You can add photos of other areas and build again.
-
-**How it works.** The pocket and its cushions show where the photo is on the table. The camera's position comes from the lens's focal length (read from the photo), the right angle between the cushions, and the size of the balls in the shot, since every ball is the same known size. In tests on rendered close-up photos, balls were placed to within a few millimetres when the baulk line or D was in view, and to about 1 cm with just a pocket and a few balls.
+In tests on rendered photos with known ball positions, two end-on photos placed every ball to within about 1 cm, and a close-up of one pocket with the D in view placed balls to within a few millimetres. Real photos will be less tidy than that, so check the balls ringed in orange. Two or more pockets in a photo make a big difference.
 
 **Sides.** In snooker, the pockets and cushions are named after the green and yellow sides. The green side is on the left as seen from the baulk end and the yellow side on the right. The pockets are the green and yellow pockets (baulk corners), the green-side and yellow-side middles, and the green-side and yellow-side top pockets. The position readout gives each ball's distance from the baulk cushion and from the green cushion. In pool, left and right are as seen from the baulk end.
 
